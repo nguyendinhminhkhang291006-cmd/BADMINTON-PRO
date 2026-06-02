@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BADMINTON PRO - Thiết bị cầu lông chuyên nghiệp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-text">BADMINTON</span>
+                <span class="logo-pro">PRO</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#/" class="nav-link active" data-page="home">TRANG CHỦ</a>
+                <a href="#/products" class="nav-link" data-page="products">SẢN PHẨM</a>
+                <a href="#/cart" class="nav-link" data-page="cart">
+                    GIỎ HÀNG
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+                <a href="#/login" class="nav-link" data-page="login">ĐĂNG NHẬP</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- HOME PAGE -->
+        <section id="home-page" class="page active">
+            <!-- Hero Banner -->
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <h1 class="hero-title">CHINH PHỤC TỪNG ĐIỂM</h1>
+                    <p class="hero-subtitle">Thiết bị cầu lông chuyên nghiệp cho những nhà vô địch</p>
+                    <button class="btn btn-primary" id="heroBtn">KHÁM PHÁ NGAY</button>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-badge">BADMINTON PRO</div>
+                </div>
+            </section>
+
+            <!-- Featured Products -->
+            <section class="featured-section">
+                <div class="container">
+                    <h2 class="section-title">SẢN PHẨM NỔI BẬT</h2>
+                    <div class="products-grid">
+                        <div class="product-card" data-product-id="1">
+                            <div class="product-image">
+                            <img src="Gemini_Generated_Image_zebdn5zebdn5zebd.png" alt="Vợt Badminton Pro X1">
+                                <span class="product-badge">HOT</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Vợt Badminton Pro X1</h3>
+                                <p class="product-description">Vợt đỉnh cao với công nghệ sợi carbon mới</p>
+                                <div class="product-rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-text">(128)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <span class="price">2,890,000₫</span>
+                                    <button class="btn btn-icon" data-action="quick-view" data-id="1">→</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-product-id="2">
+                            <div class="product-image">
+                                <img src="Gemini_Generated_Image_uve7i8uve7i8uve7.png">
+                                <span class="product-badge new">NEW</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Giày Badminton Elite</h3>
+                                <p class="product-description">Giày cao cấp nhập khẩu từ Japan</p>
+                                <div class="product-rating">
+                                    <span class="stars">★★★★☆</span>
+                                    <span class="rating-text">(95)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <span class="price">1,590,000₫</span>
+                                    <button class="btn btn-icon" data-action="quick-view" data-id="2">→</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-product-id="3">
+                            <div class="product-image">
+                                <img src="Gemini_Generated_Image_1nd00r1nd00r1nd0.png" alt="Lưới Cầu Lông Chuyên Dụng">
+                                <span class="product-badge">SALE -20%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Lưới Cầu Lông Chuyên Dụng</h3>
+                                <p class="product-description">Lưới chuẩn FIFA với khung nhôm chắc chắn</p>
+                                <div class="product-rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-text">(156)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <span class="price">890,000₫</span>
+                                    <button class="btn btn-icon" data-action="quick-view" data-id="3">→</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-product-id="4">
+                            <div class="product-image">
+                                <img src="Gemini_Generated_Image_k0mli8k0mli8k0ml.png" alt="Áo Cầu Lông Premium">
+                            </div>
+                            <div class="product-info">
+                                <h3>Áo Cầu Lông Premium</h3>
+                                <p class="product-description">Chất liệu giãn ngoài, thoáng khí hoàn toàn</p>
+                                <div class="product-rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-text">(203)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <span class="price">490,000₫</span>
+                                    <button class="btn btn-icon" data-action="quick-view" data-id="4">→</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Benefits Section -->
+            <section class="benefits-section">
+                <div class="container">
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">⚡</div>
+                            <h3>VẬN CHUYỂN NHANH</h3>
+                            <p>Giao hàng toàn quốc trong 24-48 giờ</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">🔒</div>
+                            <h3>THANH TOÁN AN TOÀN</h3>
+                            <p>Bảo mật tối đa với mã hóa SSL</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">🔄</div>
+                            <h3>ĐỔI TRẢ DỄ DÀNG</h3>
+                            <p>Đổi trả miễn phí trong 30 ngày</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">⭐</div>
+                            <h3>CHẤT LƯỢNG HÀNG ĐẦU</h3>
+                            <p>Sản phẩm chính hãng 100%</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- PRODUCTS PAGE -->
+        <section id="products-page" class="page">
+            <div class="container">
+                <div class="products-header">
+                    <h1>TẤT CẢ SẢN PHẨM</h1>
+                    <div class="filter-group">
+                        <select id="categoryFilter" class="filter-select">
+                            <option value="">Tất cả danh mục</option>
+                            <option value="vot">Vợt</option>
+                            <option value="giay">Giày</option>
+                            <option value="luoi">Lưới</option>
+                            <option value="ao">Quần áo</option>
+                        </select>
+                        <select id="sortFilter" class="filter-select">
+                            <option value="default">Sắp xếp mặc định</option>
+                            <option value="price-low">Giá thấp đến cao</option>
+                            <option value="price-high">Giá cao đến thấp</option>
+                            <option value="newest">Sản phẩm mới nhất</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be rendered here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCT DETAIL PAGE -->
+        <section id="product-detail-page" class="page">
+            <div class="container">
+                <div class="product-detail">
+                    <div class="product-gallery">
+                        <div class="main-image" id="mainImage"></div>
+                        <div class="thumbnail-gallery" id="thumbnailGallery"></div>
+                    </div>
+
+                    <div class="product-details-info">
+                        <h1 id="detailProductName"></h1>
+                        <div class="detail-rating">
+                            <span class="stars" id="detailStars"></span>
+                            <span id="detailRatingText"></span>
+                        </div>
+
+                        <div class="detail-price">
+                            <span class="current-price" id="detailPrice"></span>
+                            <span class="original-price" id="detailOriginalPrice"></span>
+                        </div>
+
+                        <div class="detail-description" id="detailDescription"></div>
+
+                        <div class="detail-variants" id="variantContainer"></div>
+
+                        <div class="detail-specs" id="detailSpecs"></div>
+
+                        <div class="detail-actions">
+                            <div class="quantity-selector">
+                                <button id="quantityMinus">−</button>
+                                <input type="number" id="quantityInput" value="1" min="1">
+                                <button id="quantityPlus">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-large" id="addToCartBtn">THÊM VÀO GIỎ</button>
+                        </div>
+
+                        <div class="detail-info-box">
+                            <p><strong>Vận chuyển:</strong> Miễn phí cho đơn hàng từ 500.000₫</p>
+                            <p><strong>Đổi trả:</strong> 30 ngày không lý do</p>
+                            <p><strong>Bảo hành:</strong> 1 năm chính hãng</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SHOPPING CART PAGE -->
+        <section id="cart-page" class="page">
+            <div class="container">
+                <h1>GIỎ HÀNG CỦA BẠN</h1>
+                
+                <div class="cart-content">
+                    <div class="cart-items" id="cartItems">
+                        <!-- Cart items will be rendered here -->
+                    </div>
+
+                    <div class="cart-sidebar">
+                        <div class="cart-summary">
+                            <div class="summary-row">
+                                <span>Tạm tính:</span>
+                                <span id="subtotal">0₫</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Vận chuyển:</span>
+                                <span id="shipping">Miễn phí</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Giảm giá:</span>
+                                <span id="discount">0₫</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-row total">
+                                <span>Tổng cộng:</span>
+                                <span id="total">0₫</span>
+                            </div>
+                            <button class="btn btn-primary btn-large" id="checkoutBtn">THANH TOÁN</button>
+                            <a href="#/products" class="btn btn-secondary btn-large">TIẾP TỤC MUA SẮM</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="emptyCart" class="empty-state">
+                    <div class="empty-icon">🛒</div>
+                    <h2>Giỏ hàng trống</h2>
+                    <p>Hãy bắt đầu mua sắm những sản phẩm chất lượng cao</p>
+                    <a href="#/products" class="btn btn-primary">KHÁM PHÁ SẢN PHẨM</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOGIN PAGE -->
+        <section id="login-page" class="page">
+            <div class="login-container">
+                <div class="login-form-wrapper">
+                    <h1>ĐĂNG NHẬP</h1>
+                    <p class="login-subtitle">Vào tài khoản BADMINTON PRO của bạn</p>
+
+                    <form id="loginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Mật khẩu</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">Nhớ tôi</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">ĐĂNG NHẬP</button>
+                    </form>
+
+                    <div class="login-divider">HOẶC</div>
+
+                    <div class="social-login">
+                        <button class="btn btn-social">
+                            <span class="social-icon">f</span> Facebook
+                        </button>
+                        <button class="btn btn-social">
+                            <span class="social-icon">G</span> Google
+                        </button>
+                    </div>
+
+                    <div class="login-footer">
+                        <p>Chưa có tài khoản? <a href="#/register">Đăng ký ngay</a></p>
+                        <p><a href="#/forgot-password">Quên mật khẩu?</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>VỀ CHÚNG TÔI</h3>
+                    <p>BADMINTON PRO cung cấp thiết bị cầu lông chuyên nghiệp hàng đầu Việt Nam</p>
+                </div>
+                <div class="footer-section">
+                    <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+                    <ul>
+                        <li><a href="#">Liên hệ chúng tôi</a></li>
+                        <li><a href="#">Chính sách bảo hành</a></li>
+                        <li><a href="#">Hướng dẫn đổi trả</a></li>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>CHÍNH SÁCH</h3>
+                    <ul>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Chính sách thanh toán</a></li>
+                        <li><a href="#">Chính sách vận chuyển</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>LIÊN HỆ</h3>
+                    <p>Địa chỉ: 123 Đường Thể Thao, Hà Nội</p>
+                    <p>Điện thoại: 0123 456 789</p>
+                    <p>Email: support@badmintonpro.vn</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BADMINTON PRO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
