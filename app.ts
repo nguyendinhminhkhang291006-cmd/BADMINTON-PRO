@@ -27,140 +27,140 @@ interface AppState {
 const PRODUCTS: Product[] = [
     {
         id: 1,
-        name: 'Vợt Badminton Pro X1',
-        description: 'Vợt đỉnh cao với công nghệ sợi carbon mới',
+        name: 'Badminton Racket Pro X1',
+        description: 'Premium racket with new carbon fiber technology',
         price: 2890000,
         originalPrice: 3290000,
         category: 'vot',
         rating: 5,
         reviews: 128,
         specs: {
-            'Chất liệu': 'Carbon fiber (100% composite)',
-            'Trọng lượng': '85g',
-            'Chiều dài': '675mm',
-            'Độ căng lưới': '24-26lbs',
-            'Bảo hành': '1 năm'
+            'Material': 'Carbon fiber (100% composite)',
+            'Weight': '85g',
+            'Length': '675mm',
+            'String Tension': '24-26lbs',
+            'Warranty': '1 year'
         },
         image: 'https://via.placeholder.com/250x220?text=Vợt+Pro+X1'
     },
     {
         id: 2,
-        name: 'Giày Badminton Elite',
-        description: 'Giày cao cấp nhập khẩu từ Japan',
+        name: 'Badminton Shoes Elite',
+        description: 'Premium shoes imported from Japan',
         price: 1590000,
         originalPrice: 1890000,
         category: 'giay',
         rating: 4.5,
         reviews: 95,
         specs: {
-            'Chất liệu': 'Mesh + Synthetic leather',
-            'Công nghệ': 'Shock absorption cushioning',
-            'Kích cỡ': '36-46',
-            'Xuất xứ': 'Nhật Bản',
-            'Bảo hành': '1 năm'
+            'Material': 'Mesh + Synthetic leather',
+            'Technology': 'Shock absorption cushioning',
+            'Size': '36-46',
+            'Origin': 'Japan',
+            'Warranty': '1 year'
         },
         image: 'https://via.placeholder.com/250x220?text=Giày+Badminton'
     },
     {
         id: 3,
-        name: 'Lưới Cầu Lông Chuyên Dụng',
-        description: 'Lưới chuẩn FIFA với khung nhôm chắc chắn',
+        name: 'Professional Badminton Net',
+        description: 'FIFA standard net with sturdy aluminum frame',
         price: 890000,
         originalPrice: 1090000,
         category: 'luoi',
         rating: 5,
         reviews: 156,
         specs: {
-            'Chất liệu': 'Nylon 100%',
-            'Kích thước': '17 x 2.55 m',
-            'Khung': 'Nhôm cao cấp',
-            'Trọng lượng': '2.5kg',
-            'Tính di động': 'Cao'
+            'Material': 'Nylon 100%',
+            'Dimensions': '17 x 2.55 m',
+            'Frame': 'Premium aluminum',
+            'Weight': '2.5kg',
+            'Portability': 'High'
         },
         image: 'https://via.placeholder.com/250x220?text=Lưới+Cầu+Lông'
     },
     {
         id: 4,
-        name: 'Áo Cầu Lông Premium',
-        description: 'Chất liệu giãn ngoài, thoáng khí hoàn toàn',
+        name: 'Premium Badminton Shirt',
+        description: 'Elastic material, fully breathable',
         price: 490000,
         category: 'ao',
         rating: 5,
         reviews: 203,
         specs: {
-            'Chất liệu': 'Polyester 100%',
-            'Độ giãn': 'Chiều rộng và dọc',
-            'Thoáng khí': 'Công nghệ Mesh',
-            'Kích cỡ': 'XS - 3XL',
-            'Độ bền': 'Cao'
+            'Material': 'Polyester 100%',
+            'Stretch': 'Width and length',
+            'Breathability': 'Mesh technology',
+            'Size': 'XS - 3XL',
+            'Durability': 'High'
         },
         image: 'https://via.placeholder.com/250x220?text=Áo+Cầu+Lông'
     },
     {
         id: 5,
-        name: 'Tất Cầu Lông Chuyên Nghiệp',
-        description: 'Tất nam nữ chống trượt cao cổ',
+        name: 'Professional Badminton Socks',
+        description: 'Unisex high-socks with anti-slip',
         price: 190000,
         category: 'ao',
         rating: 4.5,
         reviews: 87,
         specs: {
-            'Chất liệu': 'Cotton + Elastane',
-            'Độ cao': 'Cao cổ',
-            'Công nghệ': 'Chống trượt',
-            'Số lượng': '1 đôi',
-            'Công dụng': 'Thoáng khí'
+            'Material': 'Cotton + Elastane',
+            'Height': 'High-ankle',
+            'Technology': 'Anti-slip',
+            'Quantity': '1 pair',
+            'Function': 'Breathable'
         },
         image: 'https://via.placeholder.com/250x220?text=Tất+Cầu+Lông'
     },
     {
         id: 6,
-        name: 'Quần Badminton Unisex',
-        description: 'Quần ngắn thoáng khí, chuyên động',
+        name: 'Badminton Shorts Unisex',
+        description: 'Breathable shorts, professional grade',
         price: 390000,
         category: 'ao',
         rating: 4.5,
         reviews: 112,
         specs: {
-            'Chất liệu': 'Polyester elastane',
-            'Chiều dài': 'Quần ngắn',
-            'Túi': 'Có túi sâu',
-            'Màu sắc': 'Đa dạng',
-            'Độ co giãn': 'Cao'
+            'Material': 'Polyester elastane',
+            'Length': 'Shorts',
+            'Pockets': 'Deep pockets',
+            'Colors': 'Various',
+            'Elasticity': 'High'
         },
         image: 'https://via.placeholder.com/250x220?text=Quần+Badminton'
     },
     {
         id: 7,
-        name: 'Bóng Badminton Feather Elite',
-        description: 'Bóng vũ cầu cao cấp, bay ổn định',
+        name: 'Badminton Feather Shuttlecock Elite',
+        description: 'Premium feather shuttlecock, stable flight',
         price: 290000,
         category: 'vot',
         rating: 5,
         reviews: 178,
         specs: {
-            'Chất liệu': 'Lông vũ tự nhiên',
-            'Số lượng': '12 quả/ống',
-            'Cân nặng': '4.74-5.50g',
-            'Tiêu chuẩn': 'Quốc tế',
-            'Độ bền': 'Rất cao'
+            'Material': 'Natural feather',
+            'Quantity': '12 pcs/tube',
+            'Weight': '4.74-5.50g',
+            'Standard': 'International',
+            'Durability': 'Very high'
         },
         image: 'https://via.placeholder.com/250x220?text=Bóng+Badminton'
     },
     {
         id: 8,
-        name: 'Túi Vợt Badminton Premium',
-        description: 'Túi đựng vợt với lớp bảo vệ dày',
+        name: 'Premium Badminton Racket Bag',
+        description: 'Racket bag with thick protective layer',
         price: 590000,
         category: 'vot',
         rating: 4.5,
         reviews: 64,
         specs: {
-            'Chất liệu': 'Nylon + Foam padding',
-            'Dung tích': 'Cỡ lớn (2 vợt)',
-            'Công nghệ': 'Shock absorption',
-            'Kiểu': 'Có quai xách',
-            'Chất lượng': 'Cao cấp'
+            'Material': 'Nylon + Foam padding',
+            'Capacity': 'Large (2 rackets)',
+            'Technology': 'Shock absorption',
+            'Style': 'With handle',
+            'Quality': 'Premium'
         },
         image: 'https://via.placeholder.com/250x220?text=Túi+Vợt'
     }
